@@ -1,0 +1,19 @@
+{
+  "name": "minipro-automation-cli",
+  "version": "1.0.0",
+  "description": "Simple CLI tool for task automation, system monitoring, log cleanup, and API interaction.",
+  "type": "module",
+  "main": "bin/cli.js",
+  "bin": {
+    "minipro": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node bin/cli.js"
+  },
+  "dependencies": {
+    "archiver": "^6.0.1",
+    "chalk": "^5.3.0"
+  },
+  "author": "Markus",
+  "license": "ISC"
+}

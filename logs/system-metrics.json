@@ -1,0 +1,23 @@
+[
+  {
+    "timestamp": "2026-06-03T01:34:34.332Z",
+    "os": {
+      "platform": "win32",
+      "release": "10.0.26200",
+      "arch": "x64",
+      "hostname": "MarkusPC"
+    },
+    "cpu": {
+      "model": "Intel(R) Core(TM) i7-10850H CPU @ 2.70GHz",
+      "cores": 12,
+      "speedMhz": 2712
+    },
+    "memory": {
+      "totalGb": "31.61",
+      "freeGb": "14.62",
+      "usedGb": "16.99",
+      "percentUsed": "53.74%"
+    },
+    "uptimeSeconds": 393455
+  }
+]
